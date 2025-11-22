@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Online Quiz Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="navigateTo('home')">
+                <div class="logo-icon">🏆</div>
+                <span class="logo-text">QuizMaster</span>
+            </div>
+            <div class="nav-links">
+                <button class="nav-btn" id="nav-home" onclick="navigateTo('home')">
+                    <span class="icon">🏠</span>
+                    <span>Home</span>
+                </button>
+                <button class="nav-btn" id="nav-quizzes" onclick="navigateTo('quizzes')">
+                    <span class="icon">📚</span>
+                    <span>Quizzes</span>
+                </button>
+                <button class="nav-btn" id="nav-dashboard" onclick="navigateTo('dashboard')">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                </button>
+                <a class="acn" href="login.html">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="app"></main>
+
+    <script src="script.js"></script>
+</body>
+</html>
